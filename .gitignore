@@ -1,0 +1,16 @@
+# Built application files
+*.apk
+*.aab
+*.aar
+
+# Local configuration file (SDK path, etc)
+local.properties
+
+# Gradle and IDE caches / generated folders
+.gradle/
+.idea/
+build/
+*/build/
+*.iml
+.DS_Store
+*.class
